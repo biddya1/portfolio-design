@@ -1,204 +1,873 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Dinesh Shakya | Civil Engineer, Nepal</title>
-<meta name="description" content="Academic portfolio of Dinesh Shakya, a civil engineer from Nepal with experience in hydropower, seismic retrofitting and irrigation projects. Projects, certificates and CV.">
-<meta property="og:title" content="Dinesh Shakya | Civil Engineer, Nepal">
-<meta property="og:description" content="Academic portfolio: hydropower and seismic engineering projects, internships, certificates and CV.">
-<meta property="og:type" content="website">
-<!-- After hosting, change this to the full address, e.g. https://yoursite.com/images/photo.jpg -->
-<meta property="og:image" content="images/photo.jpg">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Dinesh Shakya | Civil Engineer</title>
+
+  <meta name="description" content="Professional and academic portfolio of Dinesh Shakya, Civil Engineering graduate from Nepal.">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
-<!--
-HOW TO UPDATE
-- Yellow text (class "ph") marks details still needed. Replace it and remove the span tags.
-- To add a project or job, copy one <article class="item"> block and edit it.
-- To add a certificate, put a JPG (under 150 KB) in "certificates" and copy one <li> in the Certificates list.
--->
+
+<!-- NAVIGATION -->
 <header class="site-header">
-  <div class="nav-bar">
-    <a class="brand" href="#home"><span class="brand-mark">DS</span>Dinesh Shakya</a>
-    <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="navLinks" aria-label="Open menu"><span></span></button>
+  <nav class="nav-bar">
+
+    <a href="#home" class="brand">
+      <span class="brand-mark">DS</span>
+      <span>Dinesh Shakya<span class="dot">.</span></span>
+    </a>
+
+    <button class="menu-btn" id="menuBtn" aria-label="Open menu" aria-expanded="false">
+      ☰
+    </button>
+
     <ul class="nav-links" id="navLinks">
+      <li><a href="#home">Home</a></li>
       <li><a href="#about">About</a></li>
       <li><a href="#education">Education</a></li>
-      <li><a href="#projects">Projects</a></li>
-      <li><a href="#experience">Experience</a></li>
       <li><a href="#skills">Skills</a></li>
-      <li><a href="#certificates">Certificates</a></li>
-      <li><a href="#achievements">Achievements</a></li>
-      <li><a href="#europe">Why Europe</a></li>
-      <li><a href="#cv">CV</a></li>
-      <li><a class="nav-cta" href="#contact">Contact</a></li>
+      <li><a href="#experience">Experience</a></li>
+       <li><a href="#certificates">Certificates</a></li>
+      <li><a href="#projects">Projects</a></li>
+     
+      <li><a href="#contact" class="nav-cta">Contact Me ↗</a></li>
     </ul>
-  </div>
+
+  </nav>
+
   <div class="progress" id="progress"></div>
 </header>
 
+
 <main>
-<section class="hero" id="home"><div class="wrap">
-  <img src="images/photo.jpg" alt="Portrait of Dinesh Shakya" width="200" height="200">
-  <div>
-    <h1>Dinesh Shakya</h1>
-    <div class="role">Civil Engineer | Seismic and Structural Engineering, Hydropower | Nepal</div>
-    <p>I am a civil engineer from Nepal with a B.E. from Nepal College of Information Technology (NCIT) and internship experience in hydropower construction, hydropower design studies and irrigation projects. My interests are seismic retrofitting, structural engineering and hydropower. I want to build advanced skills in Europe and apply them to safer, more sustainable infrastructure in Nepal.</p>
-    <div class="btns"><a class="btn primary" href="cv.pdf" download>Download CV</a><a class="btn" href="#contact">Contact Me</a></div>
+
+<!-- HERO SECTION -->
+
+<!-- HERO -->
+<section class="hero" id="home">
+
+  <div class="wrap hero-content">
+
+    <div class="hero-text">
+      <p class="hero-intro">Hello, I'm</p>
+
+      <h1>Dinesh <span>Shakya</span></h1>
+
+      <h2 class="hero-role">Civil Engineer</h2>
+
+      <p class="hero-description">
+        I am a Civil Engineering graduate from Nepal College
+        of Information Technology (NCIT), Pokhara University.
+        I have a strong academic background and practical
+        exposure through internships in engineering,
+        hydropower and related fields.
+      </p>
+
+      <div class="hero-buttons">
+        <a href="cv.pdf" target="_blank" rel="noopener" class="btn primary">
+          View My CV ↗
+        </a>
+
+        <a href="#contact" class="btn secondary">
+          Let's Connect →
+        </a>
+      </div>
+
+      <div class="hero-social">
+        <a href="https://www.linkedin.com/in/dinesh-shakya-284626344/" target="_blank" rel="noopener">LinkedIn ↗</a>
+        <a href="https://www.facebook.com/dinesh.shakya.530138" target="_blank" rel="noopener">Facebook ↗</a>
+        <span>Kathmandu, Nepal</span>
+      </div>
+    </div>
+
+    <div class="hero-image-area">
+
+      <div class="profile-circle">
+        <img src="images/photo.jpg" alt="Dinesh Shakya">
+      </div>
+
+      <div class="profile-info">
+        <span class="info-line"></span>
+        <div>
+          <strong>Civil Engineer</strong>
+          <small>B.E. · Pokhara University</small>
+        </div>
+      </div>
+
+    </div>
+
   </div>
-</div></section>
+</section>
 
-<section id="about"><div class="wrap">
-  <h2>About</h2>
-  <p>I am a civil engineering graduate from Kathmandu, Nepal. I studied at Nepal College of Information Technology (NCIT), Pokhara University, where I completed the B.E. in Civil Engineering with a grade of 3.99. <span class="ph">I chose civil engineering because I wanted to help build the infrastructure Nepal needs, especially hydropower, which can provide reliable energy for communities and the economy.</span></p>
-  <p>During my studies I completed three internships in 2025 and 2026: field research for a hydro-powered irrigation project, site supervision at a 7.3 MW hydropower project, and desk-study work at a hydropower consultancy. My academic project assessed the seismic performance of an existing reinforced concrete hospital building in ETABS and compared three retrofitting methods. These experiences showed me how important earthquake-resilient design and reliable energy and water infrastructure are for Nepal.</p>
-  <p>My research interests are seismic assessment and retrofitting, structural engineering and hydropower. I want to contribute to safer buildings and sustainable infrastructure in Nepal. <span class="ph">After my studies, I plan to return to Nepal and work on the design and construction of hydropower projects that supply reliable and sustainable energy.</span></p>
-</div></section>
 
-<section id="education"><div class="wrap">
-  <h2>Education</h2>
-  <article class="item">
-    <h3>B.E. in Civil Engineering</h3>
-    <div class="meta">Nepal College of Information Technology (NCIT), Lalitpur, Nepal | Pokhara University | <span class="ph">[start year - end year]</span></div>
-    <ul class="clean">
-      <li>Grade: 3.99 <span class="ph">out of 4.00.</span></li>
-      <li>Academic project: Seismic Vulnerability Assessment and Retrofitting of a Hospital Building (see Projects)</li>
-      <li>Key courses: <span class="ph">Structural Analysis, RC Design, Earthquake Engineering, Hydropower Engineering</span></li>
-    </ul>
-  </article>
-  <article class="item">
-    <h3>+2 Science</h3>
-    <div class="meta">Shree Bhadrakali Secondary School, Pokhara | NEB | Grade 3.55</div>
-    <h3 style="margin-top:1em">SEE</h3>
-    <div class="meta" style="margin-bottom:0">Shree Nalang Secondary School, Dhading | Grade 3.80</div>
-  </article>
-</div></section>
 
-<section id="projects"><div class="wrap">
-  <h2>Projects and research</h2>
-  <article class="item">
-    <h3>Seismic Vulnerability Assessment and Retrofitting of a Hospital Building</h3>
-    <div class="meta">Academic project, B.E. Civil Engineering | Role: <span class="ph">[your role, e.g. team member, modelling and analysis]</span></div>
-    <ul class="tags"><li>ETABS</li><li>NBC 105:2025</li><li>Nepal Retrofitting Guidelines</li></ul>
-    <dl class="proj">
-      <dt>Problem</dt><dd>Hospitals must keep working after an earthquake. This project asked whether an existing reinforced concrete (RC) hospital building in Nepal meets current seismic requirements, and how it could be strengthened if it does not.</dd>
-      <dt>Method</dt><dd>I modelled and analysed the building in ETABS according to NBC 105:2025 and the Nepal retrofitting guidelines. I then compared three strengthening options: RC jacketing, added shear walls and steel bracing.</dd>
-      <dt>Result</dt><dd><span class="ph">
-    <!-- Add 2-3 images here, for example:
-    <img src="images/hospital-1.jpg" alt="ETABS model of the hospital building" loading="lazy" style="max-width:100%;border-radius:6px;margin-top:14px"> -->
-  </article>
-</div></section>
+<!-- ABOUT SECTION -->
 
-<section id="experience"><div class="wrap">
-  <h2>Experience</h2>
-  <article class="item">
-    <h3>Design Engineering Intern</h3>
-    <div class="meta">Units Engineering Consultancy Pvt. Ltd., Lalitpur, Nepal | June - July 2026 (1 month)</div>
-    <ul class="clean">
-      <li>Learned and applied ArcGIS for mapping, topographic map interpretation and catchment delineation for hydropower planning.</li>
-      <li>Carried out hydrological calculations, flow duration curve analysis and head-loss calculations.</li>
-      <li>Helped prepare a desk-study report, technical documentation and calculation sheets, using AutoCAD for drafting.</li>
-    </ul>
-  </article>
-  <article class="item">
-    <h3>Civil Site Engineering Intern</h3>
-    <div class="meta">Malta Bagmati Hydropower Project (7.3 MW), Lalitpur, Nepal | May - June 2026 (about 1.5 months)</div>
-    <ul class="clean">
-      <li>Supervised daily site work on headworks, penstock pipeline and powerhouse construction.</li>
-      <li>Interpreted drawings, inspected reinforcement and concreting works, and prepared bar bending schedules.</li>
-      <li>Supported quantity verification and concrete quality control, including mix design and non-destructive testing.</li>
-    </ul>
-  </article>
-  <article class="item">
-    <h3>Field Research Intern</h3>
-    <div class="meta">aQysta Nepal Pvt. Ltd., Lalitpur, Nepal | 9 September - 14 November 2025 (2 months)</div>
-    <ul class="clean">
-      <li>Collected technical data for the EU co-funded Integrated Turbine Pump (ITP) project on hydro-powered irrigation.</li>
-      <li>Carried out site investigations, feasibility assessments and socio-economic surveys, and estimated water flow and head.</li>
-      <li>Worked with farmer committees and local stakeholders, and wrote technical reports from field data.</li>
-    </ul>
-  </article>
-</div></section>
+<!-- ABOUT -->
+<section id="about" class="section about-section">
+  <div class="wrap">
 
-<section id="skills"><div class="wrap">
-  <h2>Skills</h2>
-  <div class="grid2">
-    <div><h3>Software</h3><ul class="clean"><li>ETABS (structural analysis)</li><li>AutoCAD 2D</li><li>ArcGIS and Google Earth Pro</li><li>Microsoft Excel, Word, PowerPoint</li><li>ClickUp (project management)</li></ul></div>
-    <div><h3>Technical</h3><ul class="clean"><li>Seismic assessment and retrofitting (NBC 105:2025)</li><li>Quantity estimation, BOQ and bar bending schedules</li><li>Concrete mix design and quality control</li><li>Site supervision and field surveys</li><li>Hydrological calculations and desk studies</li></ul></div>
-    <div><h3>Research and reporting</h3><ul class="clean"><li>Field data collection and analysis</li><li>Technical reports and documentation</li><li>Webinars on retrofitting and UHPC</li></ul></div>
-    <div><h3>Soft skills</h3><ul class="clean"><li>Leadership: President, Civil Engineering Students' Society</li><li>Working with non-technical stakeholders in rural communities</li><li>Team coordination on site and in the office</li></ul></div>
+    <div class="section-heading reveal">
+      <span class="eyebrow">GET TO KNOW ME</span>
+      <h2>About <span>Me</span></h2>
+      <p>A brief introduction to my academic background and professional journey.</p>
+    </div>
+
+    <div class="about-card reveal">
+
+      <div class="about-accent">
+        <span>DS</span>
+        <small>CIVIL ENGINEER</small>
+      </div>
+
+      <div class="about-content">
+        <span class="about-tag">A LITTLE ABOUT MYSELF</span>
+
+        <h3>Building a Strong Foundation for the Future.</h3>
+
+        <p>
+          I am a Civil Engineering graduate from Nepal College
+          of Information Technology (NCIT), Lalitpur, affiliated
+          with Pokhara University. I completed my degree in 2026
+          with a GPA of 3.99 out of 4.00.
+        </p>
+
+        <p>
+          Through my academic journey and internship experiences,
+          I have gained exposure to engineering consultancy,
+          hydropower projects and practical engineering work.
+          These experiences have helped me strengthen my
+          technical knowledge and professional understanding.
+        </p>
+
+        <p>
+          I look forward to pursuing higher studies, improving
+          my engineering skills and contributing to meaningful
+          projects in the field of Civil Engineering.
+        </p>
+
+        <div class="about-details">
+          <div>
+            <strong>2026</strong>
+            <span>Degree Completed</span>
+          </div>
+          <div>
+            <strong>3.99 / 4.00</strong>
+            <span>Academic GPA</span>
+          </div>
+          <div>
+            <strong>Pokhara University</strong>
+            <span>University</span>
+          </div>
+        </div>
+      </div>
+
+    </div>
   </div>
-</div></section>
+</section>
 
-<section id="certificates"><div class="wrap">
-  <h2>Certificates and training</h2>
-  <p>Select a certificate to view it in full size.</p>
-  <h3>Internship certificates</h3>
-  <ul class="certs">
-    <li><a href="certificates/units-internship.jpg"><img src="certificates/units-internship.jpg" alt="Units Engineering Consultancy internship certificate" loading="lazy"><span><b>Design internship</b>Units Engineering Consultancy, 2026</span></a></li>
-    <li><a href="certificates/malta-bagmati-internship.jpg"><img src="certificates/malta-bagmati-internship.jpg" alt="Malta Bagmati Hydropower internship certificate" loading="lazy"><span><b>Site internship</b>Malta Bagmati Hydropower, 2026</span></a></li>
-    <li><a href="certificates/aqysta-internship.jpg"><img src="certificates/aqysta-internship.jpg" alt="aQysta Nepal internship letter" loading="lazy"><span><b>Field research internship</b>aQysta Nepal, 2025</span></a></li>
-  </ul>
-  <h3>Training, webinars and courses</h3>
-  <ul class="certs">
-    <li><a href="certificates/webinar-uhpc.jpg"><img src="certificates/webinar-uhpc.jpg" alt="UHPC webinar certificate" loading="lazy"><span><b>Moment-curvature behaviour of UHPC elements</b>Webinar, BITS Pilani Hyderabad, 11 Sep 2026</span></a></li>
-    <li><a href="certificates/webinar-retrofitting.jpg"><img src="certificates/webinar-retrofitting.jpg" alt="Retrofitting webinar certificate" loading="lazy"><span><b>Strengthening and retrofitting of structures</b>Webinar, BITS Pilani Hyderabad, 15 Aug 2026</span></a></li>
-    <li><a href="certificates/adb-road-safety.jpg"><img src="certificates/adb-road-safety.jpg" alt="Road safety audit course certificate" loading="lazy"><span><b>Road safety audit and safer road design</b>One-day course, ADB RCIP-AF, 27 Jul 2026</span></a></li>
-    <li><a href="certificates/coursera-clickup.jpg"><img src="certificates/coursera-clickup.jpg" alt="Coursera project certificate" loading="lazy"><span><b>Project management with ClickUp</b>Coursera, 7 Sep 2026</span></a></li>
-  </ul>
-  <p class="meta">The Coursera certificate can be verified <a href="https://coursera.org/verify/3LIC6T3EMHVS">on Coursera</a>.</p>
-</div></section>
 
-<section id="achievements"><div class="wrap">
-  <h2>Achievements and activities</h2>
-  <ul class="clean">
-    <li>President, Civil Engineering Students' Society (CESS), NCIT <span class="ph">[year]</span></li>
-    <li>College representative, Orbit Engineering Expo 2.0</li>
-    <li>Executive member, Nepal Tek Community (NTK), tenure 2025/26 (<a class="cert-link" href="certificates/ntk-executive.jpg">certificate of appreciation</a>)</li>
-    <li>Student Member, American Society of Civil Engineers (ASCE), since December 2025 (<a class="cert-link" href="certificates/asce-student-member.jpg">certificate</a>)</li>
-    <li>Participation in technical events, student initiatives and community volunteering <span class="ph"></span></li>
-  </ul>
-</div></section>
 
-<section id="europe"><div class="wrap">
-  <h2>Why Europe and Erasmus Mundus</h2>
-  <p>Nepal sits in one of the most seismically active regions in the world, and its hydropower potential is large and still mostly undeveloped. My internships and academic project showed me how much both depend on strong engineering and research. <span class="ph">[Name the study areas or programme you want, e.g. earthquake engineering or water resources.]</span></p>
-  <p>I want to study in Europe because <span class="ph"></span>. After my studies I plan to return to Nepal and work on <span class="ph">After my studies, I plan to return to Nepal and work on the seismic assessment and retrofitting of existing public buildings, such as hospitals, and on sustainable hydropower projects. I want to combine research with practical engineering so that Nepal's infrastructure becomes safer and more reliable.</span>.</p>
-</div></section>
+<!-- EDUCATION SECTION -->
+<section id="education" class="section alternate">
 
-<section id="cv"><div class="wrap">
-  <h2>Curriculum vitae</h2>
-  <p><a class="btn primary" href="cv.pdf" download>Download CV (PDF)</a></p>
-  <iframe src="cv.pdf" title="CV preview"></iframe>
-  <p class="meta">If the preview does not load on your device, please use the download button.</p>
-</div></section>
+  <div class="wrap">
 
-<section id="contact"><div class="wrap">
-  <h2>Contact</h2>
-  <ul class="clean">
-    <li>Email: <a href="mailto:shakyadinesh2060@gmail.com">shakyadinesh2060@gmail.com</a></li>
-    <li>LinkedIn: <a href="https://www.linkedin.com/in/dinesh-shakya-284626344">linkedin.com/in/dinesh-shakya-284626344</a></li>
-    <li>Location: Kathmandu, Nepal</li>
-  </ul>
-  <!-- Replace YOUR_FORM_ID with your free Formspree form ID (formspree.io), or use Netlify Forms. -->
-  <form action="https://formspree.io/f/YOUR_FORM_ID" method="POST">
-    <div><label for="n">Name</label><input id="n" name="name" required></div>
-    <div><label for="e">Email</label><input id="e" name="email" type="email" required></div>
-    <div><label for="m">Message</label><textarea id="m" name="message" rows="5" required></textarea></div>
-    <button class="submit" type="submit">Send message</button>
-  </form>
-</div></section>
+    <div class="section-heading reveal">
+      <span class="eyebrow">MY ACADEMIC BACKGROUND</span>
+      <h2>Education <span>Journey</span></h2>
+      <p>My educational qualifications and academic achievements.</p>
+    </div>
+
+
+    <div class="timeline">
+
+      <!-- BACHELOR -->
+      <article class="timeline-item reveal">
+
+        <div class="timeline-dot"></div>
+
+        <div class="content-card">
+
+          <span class="date-tag">2026 · Completed</span>
+
+          <h3>B.E. in Civil Engineering</h3>
+
+          <p class="institution">
+            Nepal College of Information Technology (NCIT)
+          </p>
+
+          <p class="meta">
+            Lalitpur, Nepal · Pokhara University
+          </p>
+
+          <div class="gpa">GPA: 3.99 / 4.00</div>
+
+        </div>
+
+      </article>
+
+
+      <!-- PLUS TWO -->
+      <article class="timeline-item reveal">
+
+        <div class="timeline-dot"></div>
+
+        <div class="content-card">
+
+          <span class="date-tag">Higher Secondary Education</span>
+
+          <h3>+2 Science</h3>
+
+          <p class="institution">
+            Shree Bhadrakali Secondary School
+          </p>
+
+          <p class="meta">
+            Pokhara · National Examination Board (NEB)
+          </p>
+
+          <div class="gpa">GPA: 3.55</div>
+
+        </div>
+
+      </article>
+
+
+      <!-- SEE -->
+      <article class="timeline-item reveal">
+
+        <div class="timeline-dot"></div>
+
+        <div class="content-card">
+
+          <span class="date-tag">Secondary Education</span>
+
+          <h3>Secondary Education Examination (SEE)</h3>
+
+          <p class="institution">
+            Shree Nalang Secondary School
+          </p>
+
+          <p class="meta">
+            Dhading, Nepal
+          </p>
+
+          <div class="gpa">GPA: 3.80</div>
+
+        </div>
+
+      </article>
+
+    </div>
+
+  </div>
+
+</section>
+
+
+<!-- SKILLS SECTION -->
+<section id="skills" class="section">
+
+  <div class="wrap">
+
+    <div class="section-heading reveal">
+      <span class="eyebrow">WHAT I WORK WITH</span>
+      <h2>Technical <span>Skills</span></h2>
+      <p>Software and productivity tools I am familiar with.</p>
+    </div>
+
+
+    <div class="skill-grid">
+
+      <div class="skill-card reveal">
+        <span>▦</span>
+        <h3>AutoCAD</h3>
+        <p>Engineering design software</p>
+      </div>
+
+      <div class="skill-card reveal">
+        <span>⌘</span>
+        <h3>Civil 3D</h3>
+        <p>Civil engineering design tool</p>
+      </div>
+
+      <div class="skill-card reveal">
+        <span>◷</span>
+        <h3>MS Project</h3>
+        <p>Project planning and management</p>
+      </div>
+
+      <div class="skill-card reveal">
+        <span>▤</span>
+        <h3>MS Excel</h3>
+        <p>Spreadsheet and data handling</p>
+      </div>
+
+      <div class="skill-card reveal">
+        <span>▧</span>
+        <h3>PowerPoint</h3>
+        <p>Presentations and documentation</p>
+      </div>
+
+      <div class="skill-card reveal">
+        <span>▣</span>
+        <h3>Microsoft Word</h3>
+        <p>Reports and documentation</p>
+      </div>
+
+    </div>
+
+  </div>
+
+</section>
+
+
+<!-- EXPERIENCE SECTION -->
+<section id="experience" class="section alternate">
+
+  <div class="wrap">
+
+    <div class="section-heading reveal">
+      <span class="eyebrow">PRACTICAL EXPOSURE</span>
+      <h2>Internships &amp; <span>Experience</span></h2>
+      <p>Organizations where I gained practical exposure.</p>
+    </div>
+
+
+    <div class="experience-grid">
+
+      <article class="experience-card reveal">
+
+        <span class="experience-number">01</span>
+
+        <div class="experience-icon">⌂</div>
+
+        <h3>Units Engineering Consultancy</h3>
+
+        <p>Internship experience</p>
+
+        <span class="experience-type">Engineering Consultancy</span>
+
+      </article>
+
+
+      <article class="experience-card reveal">
+
+        <span class="experience-number">02</span>
+
+        <div class="experience-icon">⚒</div>
+
+        <h3>Malta Bagmati Hydropower Project</h3>
+
+        <p>Internship experience</p>
+
+        <span class="experience-type">Hydropower Project</span>
+
+      </article>
+
+
+      <article class="experience-card reveal">
+
+        <span class="experience-number">03</span>
+
+        <div class="experience-icon">◇</div>
+
+        <h3>aQysta Nepal</h3>
+
+        <p>Internship experience</p>
+
+        <span class="experience-type">Practical Exposure</span>
+
+      </article>
+
+    </div>
+
+
+    <p class="section-note">
+      Specific roles and dates can be added after verification.
+    </p>
+
+  </div>
+
+</section>
+<!-- CERTIFICATES SECTION -->
+<section id="certificates" class="section alternate">
+
+  <div class="wrap">
+
+    <div class="section-heading reveal">
+      <span class="eyebrow">LEARNING &amp; DEVELOPMENT</span>
+      <h2>Certificates &amp; <span>Training</span></h2>
+      <p>Selected certificates from internships, webinars and courses.</p>
+    </div>
+
+
+    <!-- INTERNSHIP CERTIFICATE -->
+    <h3 class="subheading">Internship Certificates</h3>
+
+    <div class="certificate-grid">
+
+      <article class="certificate-card reveal">
+
+        <a href="certificates/units-internship.jpg"
+           class="certificate-image">
+
+          <img src="certificates/units-internship.jpg"
+               alt="Units Engineering Consultancy Internship Certificate"
+               loading="lazy">
+
+          <span class="image-overlay">
+            View Certificate ↗
+          </span>
+
+        </a>
+
+        <div class="certificate-info">
+
+          <span class="certificate-type">INTERNSHIP</span>
+
+          <h3>Design Internship</h3>
+
+          <p>Units Engineering Consultancy</p>
+
+        </div>
+
+      </article>
+
+    </div>
+
+
+    <!-- TRAINING AND WEBINARS -->
+    <h3 class="subheading">Training, Webinars and Courses</h3>
+
+    <div class="certificate-grid">
+
+
+      <article class="certificate-card reveal">
+
+        <a href="certificates/webinar-uhpc.jpg"
+           class="certificate-image">
+
+          <img src="certificates/webinar-uhpc.jpg"
+               alt="UHPC webinar certificate"
+               loading="lazy">
+
+          <span class="image-overlay">
+            View Certificate ↗
+          </span>
+
+        </a>
+
+        <div class="certificate-info">
+
+          <span class="certificate-type">WEBINAR</span>
+
+          <h3>Moment-curvature behaviour of UHPC elements</h3>
+
+          <p>BITS Pilani Hyderabad · 11 Sep 2026</p>
+
+        </div>
+
+      </article>
+
+
+      <article class="certificate-card reveal">
+
+        <a href="certificates/webinar-retrofitting.jpg"
+           class="certificate-image">
+
+          <img src="certificates/webinar-retrofitting.jpg"
+               alt="Retrofitting webinar certificate"
+               loading="lazy">
+
+          <span class="image-overlay">
+            View Certificate ↗
+          </span>
+
+        </a>
+
+        <div class="certificate-info">
+
+          <span class="certificate-type">WEBINAR</span>
+
+          <h3>Strengthening and retrofitting of structures</h3>
+
+          <p>BITS Pilani Hyderabad · 15 Aug 2026</p>
+
+        </div>
+
+      </article>
+
+
+      <article class="certificate-card reveal">
+
+        <a href="certificates/adb-road-safety.jpg"
+           class="certificate-image">
+
+          <img src="certificates/adb-road-safety.jpg"
+               alt="Road safety audit certificate"
+               loading="lazy">
+
+          <span class="image-overlay">
+            View Certificate ↗
+          </span>
+
+        </a>
+
+        <div class="certificate-info">
+
+          <span class="certificate-type">TRAINING</span>
+
+          <h3>Road safety audit and safer road design</h3>
+
+          <p>One-day course · ADB RCIP-AF · 27 Jul 2026</p>
+
+        </div>
+
+      </article>
+
+
+      <article class="certificate-card reveal">
+
+        <a href="certificates/coursera-clickup.jpg"
+           class="certificate-image">
+
+          <img src="certificates/coursera-clickup.jpg"
+               alt="Coursera project certificate"
+               loading="lazy">
+
+          <span class="image-overlay">
+            View Certificate ↗
+          </span>
+
+        </a>
+
+        <div class="certificate-info">
+
+          <span class="certificate-type">ONLINE COURSE</span>
+
+          <h3>Project management with ClickUp</h3>
+
+          <p>Coursera · 7 Sep 2026</p>
+
+          <a class="verify-link"
+             href="https://coursera.org/verify/3LIC6T3EMHVS"
+             target="_blank"
+             rel="noopener">
+            Verify Certificate ↗
+          </a>
+
+        </div>
+
+      </article>
+
+
+    </div>
+
+  </div>
+
+</section>
+
+
+
+<!-- PROJECTS SECTION -->
+<section id="projects" class="section">
+
+  <div class="wrap">
+
+    <div class="section-heading reveal">
+      <span class="eyebrow">MY WORK</span>
+      <h2>Academic <span>Projects</span></h2>
+      <p>Selected academic and professional projects.</p>
+    </div>
+
+
+    <div class="project-placeholder reveal">
+
+      <div class="project-symbol">＋</div>
+
+      <h3>Projects Coming Soon</h3>
+
+      <p>
+        Academic and professional projects will be added here.
+        Please check back for future updates.
+      </p>
+
+    </div>
+
+  </div>
+
+</section>
+
+
+<!-- RESEARCH SECTION -->
+<section id="research" class="section alternate">
+
+  <div class="wrap">
+
+    <div class="section-heading reveal">
+      <span class="eyebrow">ACADEMIC CONTRIBUTIONS</span>
+      <h2>Research &amp; <span>Publications</span></h2>
+    </div>
+
+
+    <div class="simple-card reveal">
+
+      <span class="large-symbol">✧</span>
+
+      <h3>Research Work Coming Soon</h3>
+
+      <p>
+        Research work and publications will be added here.
+      </p>
+
+    </div>
+
+  </div>
+
+</section>
+
+
+<!-- PROFESSIONAL PROFILE -->
+<section id="profile" class="section">
+
+  <div class="wrap">
+
+    <div class="section-heading reveal">
+      <span class="eyebrow">PROFESSIONAL SUMMARY</span>
+      <h2>Professional <span>Profile</span></h2>
+    </div>
+
+
+    <div class="about-card reveal">
+
+      <div class="about-icon">◈</div>
+
+      <div>
+
+        <p>
+          A Civil Engineering graduate from Pokhara University
+          with a strong academic background and practical exposure
+          through internships in engineering consultancy,
+          hydropower, and field research.
+        </p>
+
+        <p>
+          Familiar with engineering software and productivity
+          tools, including AutoCAD, Civil 3D, MS Project,
+          and Microsoft Office applications.
+        </p>
+
+        <p>
+          Interested in expanding technical knowledge,
+          pursuing higher education, and exploring professional
+          opportunities across different areas of Civil Engineering.
+        </p>
+
+      </div>
+
+    </div>
+
+  </div>
+
+</section>
+
+
+<!-- GOALS SECTION -->
+<section id="goals" class="section">
+
+  <div class="wrap">
+
+    <div class="goal-card reveal">
+
+      <span class="eyebrow">LOOKING AHEAD</span>
+
+      <h2>Academic &amp; Career <span>Goals</span></h2>
+
+      <p>
+        I am interested in pursuing further studies and exploring
+        professional opportunities across the field of Civil Engineering.
+      </p>
+
+    </div>
+
+  </div>
+
+</section>
+
+
+
+
+<!-- CV SECTION -->
+<section id="cv" class="section">
+
+  <div class="wrap">
+
+    <div class="cv-card reveal">
+
+      <div>
+
+        <span class="eyebrow">MY RESUME</span>
+
+        <h2>Want to know more <span>about me?</span></h2>
+
+        <p>
+          Explore my CV for more details about my education,
+          skills and experience.
+        </p>
+
+      </div>
+
+
+      <div class="cv-buttons">
+
+        <a href="cv.pdf"
+           target="_blank"
+           rel="noopener"
+           class="btn primary">
+          View CV ↗
+        </a>
+
+        <a href="cv.pdf"
+           download
+           class="btn secondary">
+          Download CV ↓
+        </a>
+
+      </div>
+
+    </div>
+
+  </div>
+
+</section>
+
+
+<!-- CONTACT SECTION -->
+<section id="contact" class="section contact-section">
+
+  <div class="wrap">
+
+    <div class="section-heading reveal">
+
+      <span class="eyebrow">GET IN TOUCH</span>
+
+      <h2>Let's <span>Connect</span></h2>
+
+      <p>
+        Feel free to reach out for academic or professional opportunities.
+      </p>
+
+    </div>
+
+
+    <div class="contact-grid">
+
+
+      <a href="mailto:shakyadinesh2060@gmail.com"
+         class="contact-card reveal">
+
+        <span>✉</span>
+
+        <div>
+          <small>EMAIL</small>
+          <strong>shakyadinesh2060@gmail.com</strong>
+        </div>
+
+        <b>↗</b>
+
+      </a>
+
+
+      <a href="https://www.linkedin.com/in/dinesh-shakya-284626344/"
+         target="_blank"
+         rel="noopener"
+         class="contact-card reveal">
+
+        <span>in</span>
+
+        <div>
+          <small>LINKEDIN</small>
+          <strong>Connect professionally</strong>
+        </div>
+
+        <b>↗</b>
+
+      </a>
+
+
+      <a href="https://www.facebook.com/dinesh.shakya.530138"
+         target="_blank"
+         rel="noopener"
+         class="contact-card reveal">
+
+        <span>f</span>
+
+        <div>
+          <small>FACEBOOK</small>
+          <strong>Facebook Profile</strong>
+        </div>
+
+        <b>↗</b>
+
+      </a>
+
+
+      <div class="contact-card reveal">
+
+        <span>⌖</span>
+
+        <div>
+          <small>LOCATION</small>
+          <strong>Kathmandu, Nepal</strong>
+        </div>
+
+      </div>
+
+
+    </div>
+
+  </div>
+
+</section>
+
 </main>
 
-<footer><div class="wrap">&copy; <span id="y">2026</span> Dinesh Shakya. Civil Engineer, Nepal.</div></footer>
 
-<div class="lightbox" id="lightbox" aria-label="Certificate viewer"><button type="button" aria-label="Close">&times;</button><img src="" alt=""></div>
+<!-- FOOTER -->
+<footer>
+
+  <div class="wrap">
+
+    <a href="#home" class="footer-brand">
+      DS<span>.</span>
+    </a>
+
+    <p>
+      © <span id="year">2026</span> Dinesh Shakya. All rights reserved.
+    </p>
+
+    <a href="#home" class="back-top">
+      Back to top ↑
+    </a>
+
+  </div>
+
+</footer>
+
 
 <script src="script.js"></script>
+
 </body>
 </html>
