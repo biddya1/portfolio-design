@@ -1501,7 +1501,6 @@ button {
   top: 80px;
   left: -130px;
   border: 1px solid rgba(22, 164, 153, .20);
-
   box-shadow:
     0 0 0 20px rgba(22, 164, 153, .035),
     0 0 0 40px rgba(22, 164, 153, .025);
@@ -1513,7 +1512,6 @@ button {
   right: -145px;
   bottom: 20px;
   border: 1px solid rgba(111, 105, 190, .18);
-
   box-shadow:
     0 0 0 20px rgba(111, 105, 190, .035),
     0 0 0 40px rgba(111, 105, 190, .025);
@@ -1524,10 +1522,7 @@ button {
   z-index: 1;
 }
 
-
-/* ==========================================
-   SECTION HEADING
-========================================== */
+/* SECTION HEADING */
 
 #skills .section-heading {
   text-align: center;
@@ -1562,10 +1557,7 @@ button {
   margin: 0;
 }
 
-
-/* ==========================================
-   CATEGORY HEADING
-========================================== */
+/* CATEGORY HEADING */
 
 #skills .skill-category {
   display: flex;
@@ -1585,17 +1577,10 @@ button {
 #skills .category-line {
   flex: 1;
   height: 1px;
-  background: linear-gradient(
-    90deg,
-    #9bd8cf,
-    transparent
-  );
+  background: linear-gradient(90deg, #9bd8cf, transparent);
 }
 
-
-/* ==========================================
-   SKILLS GRID
-========================================== */
+/* SKILLS GRID */
 
 #skills .skill-grid {
   display: grid;
@@ -1607,10 +1592,7 @@ button {
   grid-template-columns: repeat(3, minmax(0, 1fr));
 }
 
-
-/* ==========================================
-   SKILL CARD
-========================================== */
+/* SKILL CARD */
 
 #skills .skill-card {
   position: relative;
@@ -1621,12 +1603,7 @@ button {
   min-height: 185px;
   padding: 23px 22px;
 
-  background: linear-gradient(
-    145deg,
-    #ffffff,
-    #f4f8fc
-  );
-
+  background: linear-gradient(145deg, #ffffff, #f4f8fc);
   border: 1px solid #d5e2ec;
   border-radius: 14px;
 
@@ -1637,7 +1614,6 @@ button {
     box-shadow .35s ease,
     border-color .35s ease;
 }
-
 
 /* TOP GRADIENT LINE */
 
@@ -1662,7 +1638,6 @@ button {
   transition: transform .4s ease;
 }
 
-
 /* DECORATIVE CIRCLE */
 
 #skills .skill-card::after {
@@ -1681,13 +1656,11 @@ button {
   transition: transform .45s ease;
 }
 
-
 /* CARD HOVER */
 
 #skills .skill-card:hover {
   transform: translateY(-7px);
   border-color: #36b7a9;
-
   box-shadow: 0 15px 30px rgba(24, 47, 78, .13);
 }
 
@@ -1699,10 +1672,7 @@ button {
   transform: scale(1.5);
 }
 
-
-/* ==========================================
-   ACTUAL SOFTWARE LOGO
-========================================== */
+/* ACTUAL SOFTWARE LOGO */
 
 #skills .skill-logo {
   display: flex;
@@ -1714,12 +1684,7 @@ button {
   padding: 9px;
   margin-bottom: 16px;
 
-  background: linear-gradient(
-    135deg,
-    #edf5fa,
-    #e5f3f1
-  );
-
+  background: linear-gradient(135deg, #edf5fa, #e5f3f1);
   border: 1px solid #d8e8eb;
   border-radius: 13px;
 
@@ -1741,17 +1706,12 @@ button {
 
 #skills .skill-card:hover .skill-logo {
   transform: translateY(-4px) scale(1.06);
-
   background: #e0f4ef;
   border-color: #8ed5c9;
-
   box-shadow: 0 7px 15px rgba(22, 150, 140, .12);
 }
 
-
-/* ==========================================
-   SKILL TITLE
-========================================== */
+/* SKILL TITLE */
 
 #skills .skill-card h3 {
   color: #1b3455;
@@ -1759,14 +1719,12 @@ button {
   font-weight: 750;
   line-height: 1.4;
   margin: 0 0 7px;
-
   transition: color .3s ease;
 }
 
 #skills .skill-card:hover h3 {
   color: #118f86;
 }
-
 
 /* DESCRIPTION */
 
@@ -1777,10 +1735,33 @@ button {
   margin: 0;
 }
 
+/* SW DTM CARD - SAME SIZE AS OTHER SOFTWARE CARDS */
 
-/* ==========================================
-   REVEAL ANIMATION
-========================================== */
+#skills .skill-grid > .sw-dtm-card {
+  grid-column: auto !important;
+  width: 100%;
+  min-width: 0;
+  min-height: 185px;
+  padding: 23px 22px;
+  justify-self: stretch;
+  align-self: stretch;
+  box-sizing: border-box;
+}
+
+#skills .skill-grid > .sw-dtm-card .skill-logo {
+  width: 58px;
+  height: 58px;
+  padding: 9px;
+  margin-bottom: 16px;
+}
+
+#skills .skill-grid > .sw-dtm-card .skill-logo img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+/* REVEAL ANIMATION */
 
 #skills .skill-card.reveal {
   transition:
@@ -1790,10 +1771,7 @@ button {
     border-color .35s ease;
 }
 
-
-/* ==========================================
-   TABLET RESPONSIVE
-========================================== */
+/* TABLET RESPONSIVE */
 
 @media (max-width: 900px) {
 
@@ -1810,12 +1788,13 @@ button {
   #skills .section-heading h2 {
     font-size: 35px;
   }
+
+  #skills .skill-grid > .sw-dtm-card {
+    grid-column: auto !important;
+  }
 }
 
-
-/* ==========================================
-   MOBILE RESPONSIVE
-========================================== */
+/* MOBILE RESPONSIVE */
 
 @media (max-width: 550px) {
 
@@ -1869,6 +1848,30 @@ button {
   #skills .skill-card p {
     font-size: 11px;
   }
+
+  #skills .skill-grid > .sw-dtm-card {
+    min-height: 150px;
+    padding: 20px;
+  }
+
+  #skills .skill-grid > .sw-dtm-card .skill-logo {
+    width: 50px;
+    height: 50px;
+    padding: 8px;
+  }
+}
+
+/* ACCESSIBILITY */
+
+@media (prefers-reduced-motion: reduce) {
+
+  #skills .skill-card,
+  #skills .skill-card::before,
+  #skills .skill-card::after,
+  #skills .skill-logo {
+    transition: none !important;
+    animation: none !important;
+  }
 }
 
 
@@ -1899,6 +1902,7 @@ button {
   position: relative;
   padding: 85px 0;
   overflow: hidden;
+
   background:
     radial-gradient(circle at 5% 10%, rgba(20, 150, 140, 0.09), transparent 32%),
     radial-gradient(circle at 95% 90%, rgba(30, 65, 110, 0.08), transparent 35%),
@@ -1911,7 +1915,10 @@ button {
   z-index: 1;
 }
 
-/* Section Heading */
+/* =========================================
+   SECTION HEADING
+========================================= */
+
 #experience .section-heading {
   max-width: 700px;
   margin: 0 auto 45px;
@@ -1922,9 +1929,11 @@ button {
   display: inline-block;
   margin-bottom: 12px;
   padding: 7px 14px;
+
   border-radius: 30px;
   background: #e3f3f0;
   color: #087e75;
+
   font-size: 11px;
   font-weight: 800;
   letter-spacing: 1.5px;
@@ -1933,6 +1942,7 @@ button {
 #experience .section-heading h2 {
   margin: 0 0 13px;
   color: #172f53;
+
   font-size: clamp(28px, 4vw, 38px);
   font-weight: 800;
   line-height: 1.25;
@@ -1945,24 +1955,32 @@ button {
 #experience .section-heading p {
   max-width: 620px;
   margin: 0 auto;
+
   color: #64748b;
   font-size: 14px;
   line-height: 1.8;
 }
 
-/* Experience Grid */
-.experience-grid {
+/* =========================================
+   EXPERIENCE GRID
+========================================= */
+
+#experience .experience-grid {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: 22px;
   align-items: stretch;
 }
 
-/* Experience Card */
-.experience-card {
+/* =========================================
+   EXPERIENCE CARD
+========================================= */
+
+#experience .experience-card {
   position: relative;
   display: flex;
   flex-direction: column;
+
   min-width: 0;
   padding: 19px;
   overflow: hidden;
@@ -1980,38 +1998,41 @@ button {
 }
 
 /* Top Accent Line */
-.experience-card::before {
+#experience .experience-card::before {
   content: "";
   position: absolute;
   top: 0;
   left: 0;
+
   width: 100%;
   height: 4px;
 
   background: linear-gradient(90deg, #18375f, #159b91);
+
   transform: scaleX(0);
   transform-origin: left;
   transition: transform 0.35s ease;
 }
 
-.experience-card:hover::before {
+#experience .experience-card:hover::before {
   transform: scaleX(1);
 }
 
-.experience-card:hover {
+#experience .experience-card:hover {
   transform: translateY(-7px);
   border-color: #a8d9d2;
+
   box-shadow: 0 17px 35px rgba(20, 40, 75, 0.12);
 }
 
 /* Card Number */
-.experience-number {
+#experience .experience-number {
   position: absolute;
   top: 13px;
   right: 17px;
-  z-index: 1;
+  z-index: 2;
 
-  color: rgba(24, 55, 95, 0.10);
+  color: rgba(24, 55, 95, 0.12);
   font-size: 35px;
   font-weight: 800;
   line-height: 1;
@@ -2019,11 +2040,16 @@ button {
   pointer-events: none;
 }
 
-/* Experience Photo */
-.experience-photo {
+/* =========================================
+   EXPERIENCE PHOTO
+   SAME HEIGHT FOR ALL CARDS
+========================================= */
+
+#experience .experience-photo {
   width: 100%;
   height: 165px;
   margin-bottom: 16px;
+
   overflow: hidden;
   flex-shrink: 0;
 
@@ -2031,7 +2057,7 @@ button {
   background: #eaf0f5;
 }
 
-.experience-photo img {
+#experience .experience-photo img {
   display: block;
   width: 100%;
   height: 100%;
@@ -2042,16 +2068,20 @@ button {
   transition: transform 0.5s ease;
 }
 
-.experience-card:hover .experience-photo img {
+#experience .experience-card:hover .experience-photo img {
   transform: scale(1.055);
 }
 
-/* Internship Type */
-.experience-type {
+/* =========================================
+   EXPERIENCE TYPE
+========================================= */
+
+#experience .experience-type {
   display: inline-flex;
   align-self: flex-start;
   align-items: center;
 
+  width: fit-content;
   margin-bottom: 11px;
   padding: 6px 10px;
 
@@ -2066,47 +2096,99 @@ button {
   text-transform: uppercase;
 }
 
-/* Company / Project Name */
-.experience-card h3 {
-  margin: 0 0 7px;
-  color: #183454;
+/* =========================================
+   CARD TITLE
+========================================= */
 
+#experience .experience-card h3 {
+  margin: 0 0 7px;
+
+  color: #183454;
   font-size: 16px;
   font-weight: 750;
   line-height: 1.5;
 }
 
 /* Company Name */
-.experience-card .experience-company {
+#experience .experience-card .experience-company {
   margin: 0 0 5px;
-  color: #64748b;
 
+  color: #64748b;
   font-size: 12px;
   font-weight: 600;
   line-height: 1.6;
 }
 
-/* Internship Date */
-.experience-card .experience-date {
+/* Experience Date */
+#experience .experience-card .experience-date {
   margin: 0 0 13px;
-  color: #07877e;
 
+  color: #07877e;
   font-size: 11px;
   font-weight: 750;
   line-height: 1.6;
 }
 
-/* Description */
-.experience-card .experience-description {
-  margin: 0 0 17px;
-  color: #53657a;
+/* =========================================
+   PROJECT DETAILS
+   For Ghatal Group
+========================================= */
 
+#experience .experience-project {
+  margin: 3px 0 15px;
+  padding: 13px;
+
+  background: #f2f8fa;
+  border-left: 3px solid #159b91;
+  border-radius: 7px;
+}
+
+#experience .experience-project span {
+  display: block;
+  margin-bottom: 6px;
+
+  color: #07877e;
+  font-size: 9px;
+  font-weight: 800;
+  letter-spacing: 1.2px;
+}
+
+#experience .experience-project h4 {
+  margin: 0 0 5px;
+  padding: 0;
+  border: none;
+
+  color: #183454;
+  font-size: 13px;
+  font-weight: 750;
+  line-height: 1.5;
+}
+
+#experience .experience-project p {
+  margin: 0;
+
+  color: #64748b;
+  font-size: 11px;
+  line-height: 1.65;
+}
+
+/* =========================================
+   DESCRIPTION
+========================================= */
+
+#experience .experience-card .experience-description {
+  margin: 0 0 17px;
+
+  color: #53657a;
   font-size: 12.5px;
   line-height: 1.75;
 }
 
-/* Key Highlights Heading */
-.experience-card h4 {
+/* =========================================
+   HIGHLIGHTS HEADING
+========================================= */
+
+#experience .experience-card h4 {
   margin: 0 0 12px;
   padding-bottom: 9px;
 
@@ -2117,18 +2199,21 @@ button {
   font-weight: 800;
 }
 
-/* Highlights List */
-.experience-list {
+/* =========================================
+   HIGHLIGHTS LIST
+========================================= */
+
+#experience .experience-list {
   display: grid;
   gap: 9px;
 
   padding: 0;
   margin: 0;
+
   list-style: none;
 }
 
-/* Individual Highlight */
-.experience-list li {
+#experience .experience-list li {
   position: relative;
   padding-left: 18px;
 
@@ -2137,8 +2222,7 @@ button {
   line-height: 1.65;
 }
 
-/* Teal Bullet */
-.experience-list li::before {
+#experience .experience-list li::before {
   content: "";
   position: absolute;
   top: 6px;
@@ -2151,28 +2235,37 @@ button {
   background: #159b91;
 }
 
-/* Bottom Note */
+/* =========================================
+   BOTTOM NOTE
+========================================= */
+
 #experience .section-note {
   margin: 27px 0 0;
-  color: #718096;
 
+  color: #718096;
   text-align: center;
+
   font-size: 12px;
   line-height: 1.7;
 }
 
 /* =========================================
-   RESPONSIVE DESIGN
+   TABLET RESPONSIVE
 ========================================= */
 
 @media (max-width: 1050px) {
-  .experience-grid {
+  #experience .experience-grid {
     grid-template-columns: repeat(2, minmax(0, 1fr));
     gap: 20px;
   }
 }
 
+/* =========================================
+   MOBILE RESPONSIVE
+========================================= */
+
 @media (max-width: 680px) {
+
   #experience.section {
     padding: 60px 0;
   }
@@ -2182,29 +2275,56 @@ button {
     padding: 0 12px;
   }
 
-  .experience-grid {
+  #experience .section-heading p {
+    font-size: 13px;
+  }
+
+  #experience .experience-grid {
     grid-template-columns: 1fr;
     gap: 20px;
   }
 
-  .experience-card {
+  #experience .experience-card {
     padding: 17px;
   }
 
-  .experience-photo {
+  #experience .experience-photo {
     height: 190px;
   }
 
-  .experience-card h3 {
+  #experience .experience-card h3 {
     font-size: 16px;
   }
 
-  .experience-card .experience-description {
+  #experience .experience-card .experience-description {
     font-size: 13px;
   }
 
-  .experience-list li {
+  #experience .experience-list li {
     font-size: 12px;
+  }
+
+  #experience .experience-project {
+    padding: 12px;
+  }
+}
+
+/* =========================================
+   SMALL MOBILE
+========================================= */
+
+@media (max-width: 380px) {
+
+  #experience .experience-photo {
+    height: 165px;
+  }
+
+  #experience .experience-card {
+    padding: 14px;
+  }
+
+  #experience .experience-number {
+    font-size: 29px;
   }
 }
 
@@ -2213,16 +2333,18 @@ button {
 ========================================= */
 
 @media (prefers-reduced-motion: reduce) {
-  .experience-card,
-  .experience-card::before,
-  .experience-photo img {
+
+  #experience .experience-card,
+  #experience .experience-card::before,
+  #experience .experience-photo img {
     transition: none;
   }
 
-  .experience-card:hover {
+  #experience .experience-card:hover {
     transform: none;
   }
 }
+
 
 
 
