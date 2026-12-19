@@ -71,3 +71,125 @@ const year = document.getElementById("year");
 if (year) {
   year.textContent = new Date().getFullYear();
 }
+
+// =========================================
+// FIELD VISIT SEE MORE / SHOW LESS
+// =========================================
+
+document.querySelectorAll("#field-visits .visit-toggle")
+  .forEach((button) => {
+
+    button.addEventListener("click", () => {
+
+      const card = button.closest(".field-visit-card");
+      const details = card.querySelector(".visit-details");
+
+      const isExpanded =
+        button.getAttribute("aria-expanded") === "true";
+
+      details.hidden = isExpanded;
+
+      button.setAttribute(
+        "aria-expanded",
+        String(!isExpanded)
+      );
+
+      button.innerHTML = isExpanded
+        ? 'See More <span>↓</span>'
+        : 'Show Less <span>↓</span>';
+
+    });
+
+  });
+
+/* =========================================
+   HONORS & AWARDS - SEE MORE / LESS
+========================================= */
+
+document.querySelectorAll("#honors .honor-toggle")
+  .forEach((button) => {
+
+    button.addEventListener("click", () => {
+
+      const card = button.closest(".honor-card");
+      const details = card.querySelector(".honor-details");
+
+      const isExpanded =
+        button.getAttribute("aria-expanded") === "true";
+
+      details.hidden = isExpanded;
+
+      button.setAttribute(
+        "aria-expanded",
+        String(!isExpanded)
+      );
+
+      button.innerHTML = isExpanded
+        ? 'See More <span>↓</span>'
+        : 'Show Less <span>↓</span>';
+
+    });
+
+  });
+
+document.querySelectorAll("#presentations .presentation-toggle")
+  .forEach((button) => {
+
+    button.addEventListener("click", () => {
+
+      const card = button.closest(".presentation-card");
+      const details = card.querySelector(".presentation-details");
+
+      const isExpanded =
+        button.getAttribute("aria-expanded") === "true";
+
+      details.hidden = isExpanded;
+
+      button.setAttribute(
+        "aria-expanded",
+        String(!isExpanded)
+      );
+
+      button.innerHTML = isExpanded
+        ? 'See More <span>↓</span>'
+        : 'Show Less <span>↓</span>';
+
+    });
+
+  });
+
+
+/* =========================================
+   ACADEMIC PROJECTS - SEE MORE / LESS
+========================================= */
+
+document.querySelectorAll("#projects .project-toggle")
+  .forEach((button) => {
+
+    button.addEventListener("click", () => {
+
+      const card = button.closest(".project-card");
+      const details = card.querySelector(".project-details");
+
+      const isExpanded =
+        button.getAttribute("aria-expanded") === "true";
+
+      details.hidden = isExpanded;
+
+      button.setAttribute(
+        "aria-expanded",
+        String(!isExpanded)
+      );
+
+      button.innerHTML = isExpanded
+        ? 'See More <span>↓</span>'
+        : 'Show Less <span>↓</span>';
+
+    });
+
+  });
+
+
+
+
+
